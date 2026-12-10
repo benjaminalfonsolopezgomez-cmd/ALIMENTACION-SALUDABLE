@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Alimentos Escolares</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F4F7F2;
+}
+
+
+nav {
+    background-color: #387A45;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 20px;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    background-color: #F4B942;
+    color: black;
+}
+
+
+.encabezado {
+    background-color: #387A45;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.encabezado h1 {
+    font-size: 32px;
+}
+
+
+.introduccion {
+    width: 80%;
+    margin: 35px auto;
+    text-align: center;
+    line-height: 1.7;
+    font-size: 17px;
+    color: #333;
+}
+
+
+h2 {
+    text-align: center;
+    color: #285C35;
+    margin: 30px;
+}
+
+
+.galeria {
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding-bottom: 45px;
+}
+
+
+.alimento {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+.alimento:hover {
+    transform: scale(1.05) rotate(1deg);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+.alimento img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+
+.alimento h3 {
+    color: #387A45;
+    font-size: 21px;
+    padding: 0 10px;
+}
+
+.alimento p {
+    color: #555;
+    padding: 0 18px 20px;
+    line-height: 1.5;
+}
+
+
+.mensaje {
+    background-color: #E5F0E3;
+    padding: 30px;
+    text-align: center;
+    color: #285C35;
+    line-height: 1.6;
+}
+
+
+footer {
+    background-color: #285C35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+@media (max-width: 800px) {
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .encabezado h1 {
+        font-size: 24px;
+    }
+
+}
+.alimento:nth-child(1) img {
+    clip-path: circle(48% at center);
+}
+
+.alimento:nth-child(2) img {
+    clip-path: ellipse(48% 40% at center);
+}
+
+.alimento:nth-child(3) img {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.alimento:nth-child(4) img {
+    clip-path: polygon(
+        25% 0%, 75% 0%,
+        100% 50%, 75% 100%,
+        25% 100%, 0% 50%
+    );
+}
+</style>
+</head>
+
+<body>
+
+
+<nav>
+<ul>
+    <li><a href="0INDEX.html">INICIO</a></li>
+    <li><a href="1IMPORTANCIA.html">IMPORTANCIA</a></li>
+    <li><a href="2PROBLEMATICA.html">PROBLEMATICAS</a></li>
+    <li><a href="3CONSECUENCIAS.html">CONSECUENCIAS</a></li>
+    <li><a href="4SOLUCIONES.html">SOLUCIONES</a></li>
+    <li><a href="5ALIMENTOS.html">ALIMENTOS</a></li>
+    <li><a href="6ESCUELA.html">FAMILIA Y ESCUELA</a></li>
+    <li><a href="7CONSEJOS.html">CONSEJOS</a></li>
+    <li><a href="8CONCLUSION.html">CONCLUSION</a></li>
+</ul>
+</nav>
+
+
+<div class="encabezado">
+
+    <h1>ALIMENTOS ESCOLARES</h1>
+
+    <p>Conoce los alimentos que se ofrecen en nuestra escuela</p>
+
+</div>
+
+
+<div class="introduccion">
+
+    <h2>¿Qué alimentos encontramos en el CETis?</h2>
+
+    <p>
+    La alimentación escolar es importante para los estudiantes,
+    ya que proporciona energía y nutrientes necesarios para
+    realizar sus actividades durante el día. Conocer los
+    alimentos disponibles en nuestra escuela nos permite
+    elegir mejores opciones para nuestra salud.
+    </p>
+
+</div>
+
+
+<h2>Catálogo de alimentos</h2>
+
+<div class="galeria">
+
+    <div class="alimento">
+
+        <img src="sushi.jpg" alt="Alimento escolar 1">
+
+        <h3>BOMBA DE SUSHI</h3>
+
+        <p>
+        UNA BOLA EMPANIZADA QUE CONTIENE 
+        TODOS LOS INGRENDIENTES DE UN SUSHI.
+        </p>
+
+    </div>
+
+    <div class="alimento">
+
+        <img src="sincronizada.jpg" alt="Alimento escolar 2">
+
+        <h3>SINCRONIZADA</h3>
+
+        <p>
+       QUESADILLA DE HARINA CON CARNE
+       Y MUCHO QUESO.
+        </p>
+
+    </div>
+
+    <div class="alimento">
+
+        <img src="destapadas.jpg" alt="Alimento escolar 3">
+
+        <h3>DESTAPADAS</h3>
+
+        <p>
+        TACOS DE TORTILLA DE MAIZ CON
+        CARNE Y FRIJOL.
+        </p>
+
+    </div>
+
+    <div class="alimento">
+
+        <img src="birria.jpg" alt="Alimento escolar 4">
+
+        <h3>BIRRIA</h3>
+
+        <p>
+       CALDO DE BIRRIA CON QUESADILLAS 
+       MAIZ.
+        </p>
+
+    </div>
+
+    <div class="alimento">
+
+        <img src="ensalada.jpg" alt="Alimento escolar 5">
+
+        <h3>ENSALADA</h3>
+
+        <p>
+       ENSALADA CON LECHUGA, ZANAHORIA
+       CROTONES Y TOMATE.
+        </p>
+
+    </div>
+
+    <div class="alimento">
+
+        <img src="panini.jpg" alt="Alimento escolar 6">
+
+        <h3>PANINI</h3>
+
+        <p>
+       SANDWICH TOSTADO CON ZANAHORIA Y
+       POLLO.
+        </p>
+
+    </div>
+
+</div>
+
+
+<div class="mensaje">
+
+    <h2>Una buena alimentación comienza con buenas decisiones</h2>
+
+    <p>
+    Elegir alimentos variados y nutritivos ayuda a mantener
+    una vida saludable y un mejor desempeño escolar.
+    </p>
+
+</div>
+
+
+<footer>
+
+    <p>ALIMENTACIÓN ESCOLAR | CETis</p>
+
+</footer>
+
+</body>
+</html>

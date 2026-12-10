@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Consecuencias de la Alimentación</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F4F7F2;
+}
+
+/* MENU */
+
+nav {
+    background-color: #387A45;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 20px;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    background-color: #F4B942;
+    color: black;
+}
+
+/* TITULOS */
+
+h1 {
+    text-align: center;
+    color: #285C35;
+    margin-top: 40px;
+    font-size: 30px;
+}
+
+h2 {
+    text-align: center;
+    color: #387A45;
+    margin-top: 15px;
+    margin-bottom: 35px;
+}
+
+/* GALERIA */
+
+.galeria {
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding-bottom: 50px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+    transform: scale(1.06);
+}
+
+/* ADAPTACION A PANTALLAS PEQUEÑAS */
+
+@media (max-width: 800px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+    <li><a href="0INDEX.html">INICIO</a></li>
+    <li><a href="1IMPORTANCIA.html">IMPORTANCIA</a></li>
+    <li><a href="2PROBLEMATICA.html">PROBLEMATICAS</a></li>
+    <li><a href="3CONSECUENCIAS.html">CONSECUENCIAS</a></li>
+    <li><a href="4SOLUCIONES.html">SOLUCIONES</a></li>
+    <li><a href="5ALIMENTOS.html">ALIMENTOS</a></li>
+    <li><a href="6ESCUELA.html">FAMILIA Y ESCUELA</a></li>
+    <li><a href="7CONSEJOS.html">CONSEJOS</a></li>
+    <li><a href="8CONCLUSION.html">CONCLUSION</a></li>
+</ul>
+</nav>
+
+<h1>CONSECUENCIAS DE UNA MALA ALIMENTACIÓN</h1>
+
+<h2>Galería de imágenes</h2>
+
+<div class="galeria">
+
+    <img src="sobrepeso.jpg" alt="Obesidad">
+    <img src="pesin.jpg" alt="Desnutrición">
+    <img src="cansadin.jpg" alt="Cansancio">
+    <img src="dientes.jpg" alt="Problemas de salud">
+
+    <img src="concentradin.jpg" alt="Falta de concentración">
+    <img src="huesin.jpg" alt="Enfermedades">
+    <img src="destrozadin.jpg" alt="Bajo rendimiento escolar">
+    <img src="malin.jpg" alt="Malos hábitos alimenticios">
+
+</div>
+
+</body>
+</html>

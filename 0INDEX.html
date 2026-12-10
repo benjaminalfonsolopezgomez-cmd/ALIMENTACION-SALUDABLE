@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Inicio - Alimentación Escolar</title>
+
+<style>
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5F1E8;
+}
+
+
+
+nav {
+    display: block !important;
+    width: 100%;
+    background-color: #387A45;
+    min-height: 55px;
+}
+
+nav ul {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: block !important;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    display: block !important;
+    color: white !important;
+    text-decoration: none;
+    padding: 18px 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: #F4B942;
+    color: black !important;
+}
+
+
+header {
+    background-color: #387A45;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+header p {
+    font-size: 19px;
+}
+
+
+.contenido {
+    width: 80%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #387A45;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+
+img {
+    display: block;
+    width: 500px;
+    max-width: 100%;
+    margin: 25px auto;
+    border-radius: 12px;
+}
+
+
+.boton {
+    display: inline-block;
+    background-color: #387A45;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.boton:hover {
+    background-color: #F4B942;
+    color: black;
+}
+
+
+footer {
+    background-color: #387A45;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    nav ul {
+        flex-direction: row !important;
+    }
+
+    nav ul li a {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+
+    .contenido {
+        width: 95%;
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+ <button id="botonSecreto" onclick="accesoSecreto()">•</button>
+
+    <style>
+        #botonSecreto {
+            position: fixed;
+            bottom: 8px;
+            right: 8px;
+            width: 18px;
+            height: 18px;
+            border: none;
+            border-radius: 50%;
+            background-color: #245C32;
+            color: white;
+            font-size: 12px;
+            cursor: pointer;
+            opacity: 0.35;
+            transition: 0.3s;
+        }
+
+        #botonSecreto:hover {
+            opacity: 1;
+            transform: scale(1.2);
+        }
+    </style>
+
+    <script>
+        function accesoSecreto() {
+            let contraseña = prompt("INTRODUCE LA CONTRASEÑA DE 4 CIFRAS:");
+
+            if (contraseña === null) {
+                return;
+            }
+
+            if (!/^\d{4}$/.test(contraseña)) {
+                alert("La contraseña debe tener exactamente 4 cifras.");
+                return;
+            }
+
+            if (contraseña === "6666") {
+                alert("¡ACCESO CONCEDIDO!");
+                window.location.href = "00SECRETO.html";
+            } else {
+                alert("CONTRASEÑA INCORRECTA.");
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+<nav>
+<ul>
+    <li><a href="0INDEX.html">INICIO</a></li>
+    <li><a href="1IMPORTANCIA.html">IMPORTANCIA</a></li>
+    <li><a href="2PROBLEMATICA.html">PROBLEMÁTICAS</a></li>
+    <li><a href="3CONSECUENCIAS.html">CONSECUENCIAS</a></li>
+    <li><a href="4SOLUCIONES.html">SOLUCIONES</a></li>
+    <li><a href="5ALIMENTOS.html">ALIMENTOS</a></li>
+    <li><a href="6ESCUELA.html">FAMILIA Y ESCUELA</a></li>
+    <li><a href="7CONSEJOS.html">CONSEJOS</a></li>
+    <li><a href="8CONCLUSION.html">CONCLUSIÓN</a></li>
+</ul>
+</nav>
+
+
+<header>
+    <h1>ALIMENTACIÓN ESCOLAR</h1>
+    <p>Una buena alimentación construye un mejor futuro.</p>
+</header>
+
+
+<div class="contenido">
+
+<section>
+
+    <h2>BIENVENIDO A NUESTRO SITIO WEB</h2>
+
+    <p>
+    La alimentación escolar es uno de los aspectos más importantes
+    para el desarrollo de los estudiantes. Una dieta equilibrada
+    permite obtener los nutrientes necesarios para crecer,
+    aprender y realizar las actividades diarias.
+    </p>
+
+    <img src="inicio.jpg" alt="Alimentación saludable">
+
+    <p>
+    En este sitio web conocerás la importancia de una buena
+    alimentación, sus principales problemáticas, sus consecuencias
+    y las posibles soluciones para mejorar los hábitos alimenticios
+    dentro y fuera de la escuela.
+    </p>
+
+</section>
+
+<section>
+
+    <h2>NUESTRO OBJETIVO</h2>
+
+    <p>
+    Nuestro objetivo es informar y crear conciencia sobre la
+    importancia de mantener una alimentación saludable durante
+    la etapa escolar, promoviendo mejores hábitos y decisiones
+    alimenticias entre los estudiantes.
+    </p>
+
+</section>
+
+<section>
+
+    <h2>¿QUÉ ENCONTRARÁS AQUÍ?</h2>
+
+    <p>
+    Encontrarás información sobre los beneficios de comer
+    saludablemente, los problemas relacionados con la mala
+    alimentación, los alimentos recomendados y consejos para
+    mejorar tu nutrición.
+    </p>
+
+    <center>
+       <a href="1IMPORTANCIA.html" class="boton">
+COMENZAR
+</a>
+    </center>
+
+</section>
+
+</div>
+
+
+<footer>
+    <p>ALIMENTACIÓN ESCOLAR - CUIDAR TU SALUD ES IMPORTANTE</p>
+</footer>
+
+</body>
+</html>
+
+

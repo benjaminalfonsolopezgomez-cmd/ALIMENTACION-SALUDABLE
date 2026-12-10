@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Soluciones - Alimentación Escolar</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F4F7F2;
+}
+
+
+nav {
+    background-color: #387A45;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 20px;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    background-color: #F4B942;
+    color: black;
+}
+
+
+.encabezado {
+    background-color: #387A45;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.encabezado h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.encabezado p {
+    font-size: 17px;
+}
+
+
+.introduccion {
+    width: 80%;
+    margin: 35px auto;
+    text-align: center;
+    color: #333;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+.contenedor {
+    width: 85%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+.tarjeta:hover {
+    transform: translateY(-10px) rotate(1deg);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.tarjeta h2 {
+    color: #387A45;
+    text-align: center;
+    padding: 0 15px;
+}
+
+.tarjeta p {
+    padding: 0 25px 20px;
+    text-align: justify;
+    line-height: 1.6;
+    color: #444;
+}
+
+
+.consejos {
+    background-color: #E5F0E3;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.consejos h2 {
+    color: #285C35;
+    font-size: 27px;
+}
+
+.consejos ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    font-size: 17px;
+}
+
+
+.boton {
+    display: inline-block;
+    background-color: #387A45;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    margin: 15px;
+    transition: transform 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #F4B942;
+    color: black;
+    transform: scale(1.12);
+}
+
+
+footer {
+    background-color: #285C35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 700px) {
+
+    .contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .encabezado h1 {
+        font-size: 25px;
+    }
+
+    .introduccion {
+        width: 90%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<nav>
+<ul>
+    <li><a href="0INDEX.html">INICIO</a></li>
+    <li><a href="1IMPORTANCIA.html">IMPORTANCIA</a></li>
+    <li><a href="2PROBLEMATICA.html">PROBLEMATICAS</a></li>
+    <li><a href="3CONSECUENCIAS.html">CONSECUENCIAS</a></li>
+    <li><a href="4SOLUCIONES.html">SOLUCIONES</a></li>
+    <li><a href="5ALIMENTOS.html">ALIMENTOS</a></li>
+    <li><a href="6ESCUELA.html">FAMILIA Y ESCUELA</a></li>
+    <li><a href="7CONSEJOS.html">CONSEJOS</a></li>
+    <li><a href="8CONCLUSION.html">CONCLUSION</a></li>
+</ul>
+</nav>
+
+
+<div class="encabezado">
+
+    <h1>SOLUCIONES PARA UNA MEJOR ALIMENTACIÓN</h1>
+
+    <p>Pequeños cambios, grandes beneficios</p>
+
+</div>
+
+
+<div class="introduccion">
+
+    <h2>¿Cómo podemos mejorar la alimentación escolar?</h2>
+
+    <p>
+    Mejorar la alimentación escolar requiere la participación
+    de estudiantes, familias y escuelas. Adoptar hábitos
+    saludables ayuda a mantener una buena salud, tener energía
+    y mejorar el rendimiento académico.
+    </p>
+
+</div>
+
+
+<div class="contenedor">
+
+    <div class="tarjeta">
+
+        <img src="frutas.jpg" alt="Frutas y verduras">
+
+        <h2>1. Consumir frutas y verduras</h2>
+
+        <p>
+        Incluir frutas y verduras en las comidas proporciona
+        vitaminas, minerales y fibra. Es importante consumir
+        alimentos variados y frescos diariamente.
+        </p>
+
+    </div>
+
+    <div class="tarjeta">
+
+        <img src="agua.jpg" alt="Agua natural">
+
+        <h2>2. Beber suficiente agua</h2>
+
+        <p>
+        El agua ayuda al funcionamiento del organismo.
+        Se recomienda preferir agua natural en lugar de
+        refrescos y bebidas con grandes cantidades de azúcar.
+        </p>
+
+    </div>
+
+    <div class="tarjeta">
+
+        <img src="lonche.jpg" alt="Lonche saludable">
+
+        <h2>3. Preparar lonches saludables</h2>
+
+        <p>
+        Preparar alimentos en casa permite elegir ingredientes
+        nutritivos. Un lonche puede incluir fruta, verduras,
+        cereales y alguna fuente de proteína.
+        </p>
+
+    </div>
+
+    <div class="tarjeta">
+
+        <img src="educ.jpg" alt="Educación alimentaria">
+
+        <h2>4. Promover la educación alimentaria</h2>
+
+        <p>
+        Las escuelas pueden organizar actividades, campañas
+        y pláticas para enseñar a los estudiantes la importancia
+        de mantener una alimentación equilibrada.
+        </p>
+
+    </div>
+
+</div>
+
+
+<div class="consejos">
+
+    <h2>Acciones que podemos comenzar hoy</h2>
+
+    <ul>
+
+        <li>Evitar consumir refrescos diariamente.</li>
+
+        <li>Incluir frutas en el desayuno.</li>
+
+        <li>Reducir el consumo de comida ultraprocesada.</li>
+
+        <li>Respetar los horarios de comida.</li>
+
+        <li>Realizar actividad física regularmente.</li>
+
+    </ul>
+
+    <br>
+
+    <a href="5ALIMENTOS.html" class="boton">
+    CONOCE LOS ALIMENTOS SALUDABLES
+    </a>
+
+</div>
+
+
+<footer>
+
+    <p>ALIMENTACIÓN ESCOLAR | Por una vida más saludable</p>
+
+</footer>
+
+</body>
+</html>
+

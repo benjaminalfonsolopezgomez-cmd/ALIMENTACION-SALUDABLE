@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CONSEJOS DE ALIMENTACIÓN</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F4F7F1;
+    color: #333;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #387A45;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 35px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* MENU */
+
+nav {
+    background-color: #245C32;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 13px;
+    display: block;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #F4B942;
+    color: #222;
+    transform: scale(1.08);
+}
+
+/* INTRODUCCION */
+
+.introduccion {
+    width: 85%;
+    max-width: 1000px;
+    margin: 35px auto;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.introduccion h2 {
+    color: #387A45;
+}
+
+/* TARJETAS */
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding-bottom: 50px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: transform 0.4s, box-shadow 0.4s;
+    animation: aparecer 1s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.tarjeta h3 {
+    color: #387A45;
+    padding: 0 10px;
+}
+
+.tarjeta p {
+    padding: 0 18px 20px;
+    line-height: 1.6;
+}
+
+/* ANIMACION */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CONSEJO FINAL */
+
+.consejo-final {
+    background-color: #F4B942;
+    text-align: center;
+    padding: 30px;
+    margin: 20px auto 40px;
+    width: 85%;
+    border-radius: 15px;
+}
+
+.consejo-final h2 {
+    color: #245C32;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #245C32;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 850px) {
+    .contenedor {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>CONSEJOS PARA UNA ALIMENTACIÓN SALUDABLE</h1>
+    <p>Pequeños hábitos que hacen una gran diferencia</p>
+</header>
+
+<nav>
+<ul>
+    <li><a href="0INDEX.html">INICIO</a></li>
+    <li><a href="1IMPORTANCIA.html">IMPORTANCIA</a></li>
+    <li><a href="2PROBLEMATICA.html">PROBLEMÁTICAS</a></li>
+    <li><a href="3CONSECUENCIAS.html">CONSECUENCIAS</a></li>
+    <li><a href="4SOLUCIONES.html">SOLUCIONES</a></li>
+    <li><a href="5ALIMENTOS.html">ALIMENTOS</a></li>
+    <li><a href="6ESCUELA.html">FAMILIA Y ESCUELA</a></li>
+    <li><a href="7CONSEJOS.html">CONSEJOS</a></li>
+    <li><a href="8CONCLUSION.html">CONCLUSIÓN</a></li>
+</ul>
+</nav>
+
+<section class="introduccion">
+
+    <h2>¿Cómo podemos alimentarnos mejor?</h2>
+
+    <p>
+    Mantener una alimentación saludable durante la etapa escolar
+    ayuda a mejorar la concentración, tener energía y favorecer
+    el crecimiento. Estos consejos pueden ayudar a los estudiantes
+    a desarrollar mejores hábitos alimenticios.
+    </p>
+
+</section>
+
+<section class="contenedor">
+
+    <div class="tarjeta">
+        <img src="desayuno.jpg" alt="Desayuno saludable">
+        <h3>1. No te saltes el desayuno</h3>
+        <p>
+        Desayunar antes de ir a la escuela ayuda a comenzar el día
+        con energía y favorece la concentración en las clases.
+        </p>
+    </div>
+
+    <div class="tarjeta">
+        <img src="frutas2.jpg" alt="Frutas y verduras">
+        <h3>2. Consume frutas y verduras</h3>
+        <p>
+        Incluye diferentes frutas y verduras en tus comidas.
+        Aportan vitaminas, minerales y fibra.
+        </p>
+    </div>
+
+    <div class="tarjeta">
+        <img src="agua2.jpg" alt="Agua natural">
+        <h3>3. Bebe suficiente agua</h3>
+        <p>
+        Mantente hidratado durante el día. Prefiere el agua natural
+        en lugar de bebidas azucaradas.
+        </p>
+    </div>
+
+    <div class="tarjeta">
+        <img src="sandwich.jpg" alt="Lonche saludable">
+        <h3>4. Prepara un lonche saludable</h3>
+        <p>
+        Lleva alimentos variados y nutritivos para consumir
+        durante el descanso escolar.
+        </p>
+    </div>
+
+    <div class="tarjeta">
+        <img src="ensalada.jpg" alt="Comida saludable">
+        <h3>5. Evita el exceso de comida chatarra</h3>
+        <p>
+        Reduce el consumo frecuente de productos con exceso
+        de azúcar, sal y grasas.
+        </p>
+    </div>
+
+    <div class="tarjeta">
+        <img src="manos.jpg" alt="Lavado de manos">
+        <h3>6. Mantén una buena higiene</h3>
+        <p>
+        Lava tus manos antes de comer y procura que los alimentos
+        estén limpios y bien conservados.
+        </p>
+    </div>
+
+</section>
+
+<section class="consejo-final">
+
+    <h2>¡Tu salud comienza con tus decisiones!</h2>
+
+    <p>
+    Una alimentación equilibrada y buenos hábitos diarios
+    pueden mejorar tu bienestar dentro y fuera de la escuela.
+    </p>
+
+</section>
+
+<footer>
+    <p>ALIMENTACIÓN ESCOLAR | CETIS</p>
+</footer>
+
+</body>
+</html>
